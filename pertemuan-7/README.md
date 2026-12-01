@@ -12,7 +12,7 @@ Proyek RamenKu diselesaikan dan **seluruh isi Pertemuan 1 sampai 7 digabung di f
 | [LA/](LA) | ACT 1, LA 1 sampai 5, makalah JasperReports (pengganti LA 6), **LA 7**, dan dokumentasi RamenKu |
 | [kode/](kode) | proyek akhir RamenKu: NetBeans, JasperReports, MySQL, dan Hibernate (gabungan kode Pertemuan 2 sampai 6) |
 | [kode/database/](kode/database) | database `ramenku_db`: skema, ekspor lengkap, dan diagram relasi |
-| [output/](output) | tangkapan layar dan hasil laporan Pertemuan 2 sampai 7 (108 berkas) |
+| [output/](output) | tangkapan layar dan hasil laporan Pertemuan 2 sampai 7 (115 berkas) |
 | [jaspersoft/](jaspersoft) | panduan Jaspersoft Studio dan alat uji laporan tanpa Studio |
 | [manual-book/](manual-book) | Manual Book RamenKu V2 (Word dan PDF) |
 
