@@ -1,4 +1,4 @@
-# Laporan Akhir dan dokumen Pertemuan 1 sampai 6
+# Laporan Akhir dan dokumen Pertemuan 1 sampai 7
 
 | Dokumen | Word | PDF |
 |---|:-:|:-:|
@@ -10,5 +10,6 @@
 | LA 4 | [Word](LA4_BimaGunawan_50423276.docx) | - |
 | LA 5 | [Word](LA5_BimaGunawan_50423276.docx) | - |
 | Makalah JasperReports (pengganti LA 6) | [Word](Makalah_RPL2_Pert6_JasperReports_BimaGunawan_50423276.docx) | [PDF](Makalah_RPL2_Pert6_JasperReports_BimaGunawan_50423276.pdf) |
+| LA 7 (GitHub dan Review) | [Word](LA7_BimaGunawan_50423276.docx) | [PDF](LA7_BimaGunawan_50423276.pdf) |
 
 [Kembali ke Pertemuan 7](../README.md)

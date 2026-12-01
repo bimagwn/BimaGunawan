@@ -1,6 +1,6 @@
-# Output Pertemuan 2 sampai 6
+# Output Pertemuan 2 sampai 7
 
-Nama berkas diawali nomor pertemuan (`p2-` sampai `p6-`).
+Nama berkas diawali nomor pertemuan (`p2-` sampai `p7-`).
 
 ## Pertemuan 2: OOP Java (6 berkas)
 
@@ -124,5 +124,21 @@ Nama berkas diawali nomor pertemuan (`p2-` sampai `p6-`).
 - [p6-tampilan-baru-06-riwayat-nota.png](p6-tampilan-baru-06-riwayat-nota.png)
 - [p6-tampilan-baru-07-laporan-stok-pdf.png](p6-tampilan-baru-07-laporan-stok-pdf.png)
 - [p6-tampilan-baru-08-struk-pdf.png](p6-tampilan-baru-08-struk-pdf.png)
+
+## Pertemuan 7: GitHub dan Review (7 berkas)
+
+![git status dan git add di terminal](p7-01-status-add.png)
+
+![git commit, git push, dan git log](p7-02-commit-push-log.png)
+
+![repositori di GitHub setelah push](p7-03-repo-github.png)
+
+![riwayat commit di GitHub](p7-04-riwayat-commit.png)
+
+![isi commit pembaruan database](p7-05-commit-database.png)
+
+![folder database di GitHub](p7-06-folder-database.png)
+
+![folder pertemuan-7 di GitHub](p7-07-folder-pertemuan7.png)
 
 [Kembali ke Pertemuan 7](../README.md)
